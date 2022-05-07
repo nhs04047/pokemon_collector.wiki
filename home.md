@@ -2,6 +2,8 @@
 
 
 ## 일일 스크럼
+- [2022-05-07 Scrum](https://kdt-gitlab.elice.io/ai_track/class_04/data_project/team9/pokemon-collector/-/wikis/2022-05-07-Scrum)
+
 - [2022-05-06 Scrum](https://kdt-gitlab.elice.io/ai_track/class_04/data_project/team9/pokemon-collector/-/wikis/2022-05-06-Scrum)
 
 - [2022-05-05 Scrum](https://kdt-gitlab.elice.io/ai_track/class_04/data_project/team9/pokemon-collector/-/wikis/2022-05-05-Scrum)
